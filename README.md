@@ -117,9 +117,7 @@ Actively contributed to organizing tech events, workshops, and community learnin
   <a href="mailto:aarushi7@shooliniuniversity.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="tel:+917018142833" target="_blank">
-    <img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
+  
 </p>
 
 ---
