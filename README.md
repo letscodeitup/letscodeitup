@@ -1,101 +1,150 @@
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hi,+I'm+Aarushi+Sharma+%F0%9F%91%8B;Data+Science+%7C+Python+%7C+ML+Enthusiast;Building+insights+from+data+%F0%9F%93%8A;Google+Developer+Student+Club+%7C+Core+Member" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aarushi+Sharma+%F0%9F%91%8B;Software+Engineer+%7C+Frontend+Developer;React.js+%7C+Next.js+%7C+TypeScript;Building+Responsive+%26+Real-Time+Web+Apps" alt="Typing SVG" />
 </p>
 
-<h1 align="center">✨ Welcome to my GitHub! ✨</h1>
+<h1 align="center">✨ Welcome to My GitHub! ✨</h1>
+
+<p align="center">
+  <b>Software Engineer | Frontend Developer</b><br/>
+  React.js • Next.js • TypeScript • JavaScript
+</p>
 
 ---
 
 ## 🌸 About Me
 
-I'm a **B.Tech CSE student** at **Shoolini University**, specializing in **Data Science**, with a **9.5 CGPA**. I love turning raw data into meaningful stories — whether it's telecom market trends or billionaire wealth patterns. Beyond code, I'm a poet, an artist, and a traveller at heart.
+Hey! I'm **Aarushi Sharma**, a Software Engineer from Solan, Himachal Pradesh, with 7 months of industry experience at **EazyDiner**.
 
-- 🎓 **Education:** B.Tech in CSE (Data Science Specialization) — Shoolini University, Solan *(2022–2026)*
-- 📊 **Focus:** Data Analysis, Python, Visualization, Machine Learning
-- 🌐 **Community:** Core Team Member — **Google Developer Student Clubs (GDSC)** @ Shoolini University
-- 🤝 **NGO Volunteer:** **Volanity** — empowering underprivileged children through Social & Emotional Learning
-- 🏅 **Leadership:** House Captain at D.A.V Darlaghat
-- ✨ **Fun Fact:** I write poems in my free time and believe that creativity and code go hand in hand.
+I enjoy building responsive, accessible, and performance-focused web applications. I have worked on a tablet-optimized restaurant management platform and built full-stack applications featuring real-time synchronization.
+
+- 💻 **Experience:** Software Development Engineer Intern at EazyDiner.
+- ⚛️ **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS.
+- 🔄 **Real-Time Development:** Socket.io, WebSockets, Real-Time UI Sync.
+- 🚀 **Performance:** Core Web Vitals, Lazy Loading, Code Splitting, PWA.
+- 🌐 **Backend:** Node.js, Express.js, MongoDB, REST APIs.
+- 🎓 **Education:** B.Tech in Computer Science, Shoolini University.
+- 🏆 **Achievement:** Dean's List Award — Top 10% of the class.
+
+I believe in continuous learning, writing clean code, and building products that solve real-world problems.
 
 ---
 
 ## 🛠️ Tech Stack & Skills
 
-### 💻 Languages & Fundamentals
+### 💻 Languages & Frameworks
+
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" />
 </p>
 
-### 📊 Data Science & Analysis
+### ⚡ State Management & Performance
+
 <p>
-  <img src="https://img.shields.io/badge/Data%20Analysis-FF6F61?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data%20Visualisation-8E44AD?style=for-the-badge&logo=chartdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/DSA-00897B?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/SWR-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Core_Web_Vitals-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white" />
 </p>
 
-### 🌐 Web Development
+### 🔄 Real-Time & UI Development
+
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/dnd--kit-593D88?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
+</p>
+
+### 🖥️ Backend, Database & Tools
+
+<p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### 🗄️ Databases & Tools
-<p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/DBMS-F59E0B?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
-### 🧠 Soft Skills
-`Design Thinking` `Entrepreneurial Mindset` `Vedic Mathematics` `Leadership` `SEL Facilitation`
+---
+
+## 💼 Professional Experience
+
+### Software Development Engineer (SDE) Intern
+**EazyDiner Pvt. Ltd. | Gurgaon, India**
+
+*January 2026 – July 2026*
+
+Worked on **Livetable**, a tablet-optimized restaurant management Progressive Web Application, as part of a collaborative three-member team.
+
+**Key Contributions:**
+
+- 🚀 Developed responsive frontend features using React.js, Next.js, TypeScript, Tailwind CSS, and Radix UI, contributing to a 30% improvement in operational workflow speed.
+- 🔄 Implemented real-time UI synchronization and API data fetching using SWR and TanStack Table.
+- 🖱️ Integrated dnd-kit for dynamic drag-and-drop table layouts, reducing setup time by 40%.
+- 📝 Built reusable and accessible forms using React Hook Form and Zod, reducing user input errors by 25%.
+- 📊 Integrated REST APIs, Chart.js analytics dashboards, and real-time notification interfaces.
+- ⚡ Applied responsive design, component-based architecture, and frontend performance optimization.
 
 ---
 
-## 📂 Projects
+## 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🏫 **School Management System** | A complete school management project built as part of CBSE Class XII practical examination. | Python, DBMS |
-| 💰 **Analysing Billionaire's Dataset** | Extracted meaningful trends and conclusions from a global billionaire dataset. | Python, Data Analysis |
-| ✅ **To-Do List App** | A clean CLI-based to-do list application. | Python |
-| 📚 **Student Task Manager** | Python app to help students organize and track their academic tasks. | Python |
-| 🎮 **Position Changer Game** | An interactive mini-game for list element manipulation. | Python |
-| 📡 **Indian Telecom Market Analysis** | Comprehensive analysis of Vi, Jio & Airtel — market share, revenue trends & network quality using statistical methods. | Python, Pandas, Matplotlib |
+### 🎵 Pass the Aux — Real-Time Music Queue App
 
----
+**React.js | Node.js | Express.js | Socket.io | MongoDB Atlas | YouTube API | Render**
 
-## 🏆 Certifications & Achievements
+A real-time party jukebox that allows up to 50 guests to join a music room using a QR code, add songs, and vote on the queue.
 
-- 🌟 **AI Internship** — TechSaksham (Microsoft & SAP), certified by Edunet Foundation & AICTE *(2025)*
-- ☁️ **Google Cloud Practitioner Pathway 2022** — Shoolini University
-- 🤖 **IBM Practitioner Course & IBM SkillsBuild** — Shoolini University
-- 🧑‍💻 **The Complete Python Bootcamp: Zero to Hero** — Udemy
-- 🖥️ **Computer Architecture** — NPTEL via Shoolini University
-- 📘 **Information Technology Fundamentals** — IBM
-- 🏅 **Core Team Member Certificate** — Google Developer Student Clubs, Shoolini University
-- 🎤 **Expert Talk:** *"GoFed: Energy-Accuracy Tradeoff in Abuse Classification"*
+**Key Features:**
+- 📱 QR-based room joining with a mobile-responsive interface.
+- 🔄 Real-time synchronized playback using Socket.io.
+- ⏱️ Server-held playback state with 3-second drift correction.
+- 🎶 Room-wide pause, seek, and vote-to-skip functionality.
+- ⚡ Reduced YouTube API quota usage through memory and MongoDB caching.
+- 🔐 Server-side validation, rate limiting, and CORS allow-listing.
+- ☁️ Deployed backend and frontend on Render with MongoDB Atlas.
 
----
-
-## 💼 Experience
-
-### 🤖 AI Intern — TechSaksham (Microsoft & SAP) | *2025*
-Completed a 4-week intensive AI internship focusing on hands-on AI technologies, project-based learning, and mentorship under Microsoft & SAP's joint initiative.
-
-### 🌍 Volunteer — Volanity NGO | *2023–2024*
-Facilitated online Zoom seminars for underprivileged children, teaching Social and Emotional Learning (SEL) principles to build emotional intelligence and resilience.
-
-### 👩‍💻 Core Team Member — GDSC Shoolini University
-Actively contributed to organizing tech events, workshops, and community learning initiatives under the Google Developer Student Clubs program.
+<p align="center">
+  <a href="https://github.com/letscodeitup">
+    <img src="https://img.shields.io/badge/View%20My%20GitHub%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 📈 GitHub Stats
+## 🎓 Education
+
+**Shoolini University, Solan, Himachal Pradesh**
+
+Bachelor of Technology — Computer Science  
+2022 – 2026 | CGPA: **9.2**
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🥇 **Dean's List Award** — Recognized among the top 10% of the B.Tech CSE class.
+- ☁️ **Google Cloud Practitioner Pathway 2022** — Shoolini University.
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=letscodeitup&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
@@ -108,22 +157,17 @@ Actively contributed to organizing tech events, workshops, and community learnin
 
 ---
 
-## 🌐 Connect with Me
+## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aarushi-sharma-letitbe1227/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:aarushi7@shooliniuniversity.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:aarushi.sharma1227@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  
 </p>
-
----
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=letscodeitup&label=Profile%20views&color=A78BFA&style=flat" alt="profile views" />
+  <i>Always learning. Always building. Always improving. 🚀</i>
 </p>
-
-<p align="center"><i>"Data is the new poetry — I write both." 🌸</i></p>
