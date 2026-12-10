@@ -103,9 +103,10 @@ Worked on **Livetable**, a tablet-optimized restaurant management Progressive We
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 ### 🎵 Pass the Aux — Real-Time Music Queue App
+Live demo: https://pass-the-aux.onrender.com
 
 **React.js | Node.js | Express.js | Socket.io | MongoDB Atlas | YouTube API | Render**
 
