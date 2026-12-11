@@ -8,6 +8,7 @@
 <p align="center">
   <b>Software Engineer | Frontend Developer</b><br/>
   React.js • Next.js • TypeScript • JavaScript
+  Portfolio : https://letscodeitup.github.io/portfolio/
 </p>
 
 ---
